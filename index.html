@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de Esteban Cardozo - Tecnico Universitario en Programacion y Developer" />
+  <title>Esteban Cardozo | Portfolio Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Esteban Cardozo</span>
+      </a>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar tema">Modo oscuro</button>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">Menu</button>
+      </div>
+      <ul id="menu" class="menu">
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#educacion">Educacion</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero container">
+      <p class="tag">Developer Portfolio</p>
+      <div class="hero-topline">
+        <div class="hero-band" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="hero-easter" aria-hidden="true">
+          <span class="pulse-mark"></span>
+          <span class="field-lines"></span>
+        </div>
+      </div>
+      <h1>Diseno soluciones de software escalables con foco en negocio y calidad.</h1>
+      <p class="hero-copy">
+        Soy Esteban Cardozo, Tecnico Universitario en Programacion y Developer.
+        Combino Java/Spring Boot y JavaScript con mas de ocho anos de experiencia en
+        comunicacion estrategica para transformar problemas complejos en soluciones claras.
+      </p>
+      <p class="hero-note">Una interfaz sobria, con pequenos guiños visuales para quien mira dos veces.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#proyectos">Ver Proyectos</a>
+        <a class="btn btn-secondary" href="#contacto">Contactarme</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>8+</strong><span>Anos de experiencia profesional</span></li>
+        <li><strong>4</strong><span>Proyectos destacados</span></li>
+        <li><strong>Corrientes</strong><span>Argentina</span></li>
+      </ul>
+    </section>
+
+    <section id="proyectos" class="section container reveal">
+      <div class="section-head">
+        <p class="tag">Mis Proyectos</p>
+        <h2>Proyectos construidos con foco en escalabilidad, datos y experiencia de usuario</h2>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filtro de proyectos">
+        <button class="chip active" data-filter="all">Todos</button>
+        <button class="chip" data-filter="frontend">Frontend</button>
+        <button class="chip" data-filter="backend">Backend</button>
+        <button class="chip" data-filter="fullstack">Fullstack</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="fullstack">
+          <div class="project-accent accent-racing" aria-hidden="true"></div>
+          <div class="project-carousel" data-carousel aria-label="Capturas de FleteStereo">
+            <div class="carousel-track">
+              <div class="carousel-slide is-active">
+                <div class="slide-surface surface-flete">
+                  <span class="slide-kicker">Captura 01</span>
+                  <strong>Panel de viajes</strong>
+                  <span>Vista general de operaciones</span>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-surface surface-flete-alt">
+                  <span class="slide-kicker">Captura 02</span>
+                  <strong>Gestion de pedidos</strong>
+                  <span>Estados, costos y seguimiento</span>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-surface surface-flete-soft">
+                  <span class="slide-kicker">Captura 03</span>
+                  <strong>Metricas en tiempo real</strong>
+                  <span>Sincronizacion y trazabilidad</span>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-arrow" type="button" data-direction="prev" aria-label="Captura anterior">‹</button>
+              <div class="carousel-dots">
+                <button class="carousel-dot is-active" type="button" data-slide="0" aria-label="Ver captura 1"></button>
+                <button class="carousel-dot" type="button" data-slide="1" aria-label="Ver captura 2"></button>
+                <button class="carousel-dot" type="button" data-slide="2" aria-label="Ver captura 3"></button>
+              </div>
+              <button class="carousel-arrow" type="button" data-direction="next" aria-label="Captura siguiente">›</button>
+            </div>
+          </div>
+          <h3>FleteStereo - Proyecto Integrador TUP (2025)</h3>
+          <p>App web para gestion de fletes y mudanzas con arquitectura tipada y sincronizacion en tiempo real.</p>
+          <p class="stack">Next.js, TypeScript, Supabase, Tailwind, React</p>
+          <div class="project-links">
+            <a href="#" aria-label="Ver demo del proyecto">Demo</a>
+            <a href="#" aria-label="Ver repositorio del proyecto">Repositorio</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="backend">
+          <div class="project-accent accent-racing" aria-hidden="true"></div>
+          <div class="project-carousel" data-carousel aria-label="Capturas de QuinchApp">
+            <div class="carousel-track">
+              <div class="carousel-slide is-active">
+                <div class="slide-surface surface-quinch">
+                  <span class="slide-kicker">Captura 01</span>
+                  <strong>Listado de propiedades</strong>
+                  <span>Gestion centralizada del sistema</span>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-surface surface-quinch-alt">
+                  <span class="slide-kicker">Captura 02</span>
+                  <strong>CRUD de alquileres</strong>
+                  <span>Flujo administrativo completo</span>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-surface surface-quinch-soft">
+                  <span class="slide-kicker">Captura 03</span>
+                  <strong>Logica backend</strong>
+                  <span>Spring Boot, integridad y datos</span>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-arrow" type="button" data-direction="prev" aria-label="Captura anterior">‹</button>
+              <div class="carousel-dots">
+                <button class="carousel-dot is-active" type="button" data-slide="0" aria-label="Ver captura 1"></button>
+                <button class="carousel-dot" type="button" data-slide="1" aria-label="Ver captura 2"></button>
+                <button class="carousel-dot" type="button" data-slide="2" aria-label="Ver captura 3"></button>
+              </div>
+              <button class="carousel-arrow" type="button" data-direction="next" aria-label="Captura siguiente">›</button>
+            </div>
+          </div>
+          <h3>QuinchApp - Sistema de Gestion de Alquileres (2023)</h3>
+          <p>Backend con Spring Boot y CRUD integral para administracion de propiedades.</p>
+          <p class="stack">Java (Spring Boot), JavaScript, MySQL</p>
+          <div class="project-links">
+            <a href="#" aria-label="Ver documentacion del proyecto">Doc</a>
+            <a href="#" aria-label="Ver repositorio del proyecto">Repositorio</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="fullstack">
+          <div class="project-accent accent-racing" aria-hidden="true"></div>
+          <div class="project-carousel" data-carousel aria-label="Capturas del sistema de spa">
+            <div class="carousel-track">
+              <div class="carousel-slide is-active">
+                <div class="slide-surface surface-spa">
+                  <span class="slide-kicker">Captura 01</span>
+                  <strong>Agenda de turnos</strong>
+                  <span>Vista operativa del calendario</span>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-surface surface-spa-alt">
+                  <span class="slide-kicker">Captura 02</span>
+                  <strong>Panel administrativo</strong>
+                  <span>Gestion de servicios y clientes</span>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-surface surface-spa-soft">
+                  <span class="slide-kicker">Captura 03</span>
+                  <strong>Metricas de uso</strong>
+                  <span>Control y optimizacion del flujo</span>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-arrow" type="button" data-direction="prev" aria-label="Captura anterior">‹</button>
+              <div class="carousel-dots">
+                <button class="carousel-dot is-active" type="button" data-slide="0" aria-label="Ver captura 1"></button>
+                <button class="carousel-dot" type="button" data-slide="1" aria-label="Ver captura 2"></button>
+                <button class="carousel-dot" type="button" data-slide="2" aria-label="Ver captura 3"></button>
+              </div>
+              <button class="carousel-arrow" type="button" data-direction="next" aria-label="Captura siguiente">›</button>
+            </div>
+          </div>
+          <h3>Sistema de Gestion de Spa (2025)</h3>
+          <p>Plataforma de turnos con panel administrativo para optimizar operacion y servicios.</p>
+          <p class="stack">React, Node.js, Express, MongoDB</p>
+          <div class="project-links">
+            <a href="#" aria-label="Ver demo del proyecto">Demo</a>
+            <a href="#" aria-label="Ver repositorio del proyecto">Repositorio</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="frontend">
+          <div class="project-accent accent-racing" aria-hidden="true"></div>
+          <div class="project-carousel" data-carousel aria-label="Capturas de MiGym">
+            <div class="carousel-track">
+              <div class="carousel-slide is-active">
+                <div class="slide-surface surface-migym">
+                  <span class="slide-kicker">Captura 01</span>
+                  <strong>Inicio mobile</strong>
+                  <span>Acceso rapido a asistencia y cuotas</span>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-surface surface-migym-alt">
+                  <span class="slide-kicker">Captura 02</span>
+                  <strong>Control de alumnos</strong>
+                  <span>Seguimiento simple y escalable</span>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="slide-surface surface-migym-soft">
+                  <span class="slide-kicker">Captura 03</span>
+                  <strong>Estado en tiempo real</strong>
+                  <span>Firebase y experiencia movil</span>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-arrow" type="button" data-direction="prev" aria-label="Captura anterior">‹</button>
+              <div class="carousel-dots">
+                <button class="carousel-dot is-active" type="button" data-slide="0" aria-label="Ver captura 1"></button>
+                <button class="carousel-dot" type="button" data-slide="1" aria-label="Ver captura 2"></button>
+                <button class="carousel-dot" type="button" data-slide="2" aria-label="Ver captura 3"></button>
+              </div>
+              <button class="carousel-arrow" type="button" data-direction="next" aria-label="Captura siguiente">›</button>
+            </div>
+          </div>
+          <h3>MiGym - Aplicacion Mobile (2025)</h3>
+          <p>App movil para control de asistencia y cuotas, priorizando UX y escalabilidad.</p>
+          <p class="stack">React Native, TypeScript, Expo, Firebase</p>
+          <div class="project-links">
+            <a href="#" aria-label="Ver demo del proyecto">Demo</a>
+            <a href="#" aria-label="Ver repositorio del proyecto">Repositorio</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="educacion" class="section container reveal">
+      <div class="section-head">
+        <p class="tag">Educacion</p>
+        <h2>Formacion academica en programacion y comunicacion estrategica</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-year">2024 - 2026</span>
+          <h3>Tecnicatura Universitaria en Programacion</h3>
+          <p>Universidad Tecnologica Nacional (UTN). Enfoque en software, arquitectura, bases de datos y redes.</p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-year">2013 - 2020</span>
+          <h3>Licenciatura en Comunicacion Social</h3>
+          <p>Universidad Nacional del Nordeste (UNNE). Titulo intermedio: Tecnico en Periodismo (2016).</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="section container reveal">
+      <div class="section-head">
+        <p class="tag">Contacto</p>
+        <h2>Hablemos de tu proximo proyecto</h2>
+      </div>
+
+      <div class="contact-card">
+        <p>Disponible para propuestas freelance, colaboraciones y oportunidades laborales.</p>
+        <ul class="contact-list">
+          <li>Email: <a id="email-link" href="mailto:esteban.cardozo.wec@gmail.com">esteban.cardozo.wec@gmail.com</a></li>
+          <li>LinkedIn: <a href="https://linkedin.com/in/esteban-cardozo19" target="_blank" rel="noopener noreferrer">linkedin.com/in/esteban-cardozo19</a></li>
+          <li>GitHub: <a href="https://github.com/EstebanCardoz0" target="_blank" rel="noopener noreferrer">github.com/EstebanCardoz0</a></li>
+          <li>Telefono: <a href="tel:+543794087797">+54 379 4087797</a></li>
+          <li>Ubicacion: Corrientes, Argentina</li>
+          <li>CV: <a href="cv_Esteban_Cardozo.pdf" target="_blank" rel="noopener noreferrer">Ver CV</a></li>
+        </ul>
+        <button id="copy-email" class="btn btn-primary" type="button">Copiar email</button>
+        <p id="copy-feedback" class="copy-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Esteban Cardozo. Todos los derechos reservados.</p>
+      <div class="footer-meta">
+        <span class="footer-sketch" aria-hidden="true">
+          <span class="footer-pulse"></span>
+          <span class="footer-stripes"></span>
+        </span>
+        <a href="#inicio">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
